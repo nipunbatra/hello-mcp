@@ -1,0 +1,6 @@
+fastmcp
+fastapi
+uvicorn
+google-genai
+mlx-lm
+huggingface-hub
